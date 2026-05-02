@@ -1,0 +1,3142 @@
+{
+  "als_recommendations": [
+    {
+      "user_id": "u_00332",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 8.1
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 2.1
+        },
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.2000000000000002
+        }
+      ]
+    },
+    {
+      "user_id": "u_00060",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00435",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00227",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 8.2
+        }
+      ]
+    },
+    {
+      "user_id": "u_00596",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00697",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00185",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00624",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00041",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00509",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 4.2
+        }
+      ]
+    },
+    {
+      "user_id": "u_00592",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 8.1
+        },
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00364",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 5.1
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00401",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00441",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 11.2
+        }
+      ]
+    },
+    {
+      "user_id": "u_00155",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 3.1
+        },
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00580",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00799",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00196",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        },
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00581",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00617",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 2.1
+        },
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00088",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00541",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        },
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00172",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00246",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 7.199999999999999
+        }
+      ]
+    },
+    {
+      "user_id": "u_00287",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00105",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00669",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00183",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00131",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00744",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00218",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00758",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00156",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 3.1
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00634",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 8.1
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00284",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00518",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00536",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 8.1
+        },
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00324",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00659",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 5.1
+        },
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00499",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 2.1
+        },
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00201",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00639",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00433",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 5.1
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00286",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00623",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 8.1
+        },
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00275",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 3.1
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00186",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00689",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        },
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00109",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00351",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 8.1
+        },
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00641",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00249",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 3.1
+        },
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00337",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00002",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00271",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 8.1
+        },
+        {
+          "campaign_id": "cmp_retention",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00239",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00507",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 3.1
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00537",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00043",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00545",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00755",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00392",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00151",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 3.1
+        },
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00478",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00216",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00116",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 5.1
+        },
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00504",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00340",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00382",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00053",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00792",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 2.1
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00750",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00564",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 5.1
+        },
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00245",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00513",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00561",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00584",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00347",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 5.1
+        },
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00255",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 10.2
+        },
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 5.1
+        },
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00727",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00565",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 5.1
+        },
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00258",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00268",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00253",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00691",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00713",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00508",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00303",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00682",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00054",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00338",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00112",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 0.2
+        },
+        {
+          "campaign_id": "cmp_retention",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00788",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 5.1
+        },
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00756",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00036",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00344",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00240",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00611",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00566",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00427",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00593",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00005",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 2.1
+        },
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00598",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00653",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00262",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00033",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00168",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 8.1
+        },
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00764",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 5.1
+        },
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00415",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00374",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00291",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        },
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00045",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00730",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 3.2
+        }
+      ]
+    },
+    {
+      "user_id": "u_00485",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 2.1
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00576",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00431",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00004",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00652",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 11.2
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00068",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 8.1
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00360",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 8.1
+        },
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00607",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00369",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00381",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00631",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00035",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.2000000000000002
+        }
+      ]
+    },
+    {
+      "user_id": "u_00501",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00309",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 5.1
+        },
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00250",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 15.299999999999999
+        }
+      ]
+    },
+    {
+      "user_id": "u_00170",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00424",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00308",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00232",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 8.1
+        },
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00267",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00646",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 8.1
+        },
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 5.1
+        },
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00743",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00034",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00142",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 5.1
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00547",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00101",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00290",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00447",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00295",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00098",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00220",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00714",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00662",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00335",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00242",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00305",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00023",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00740",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00321",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00434",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00011",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        },
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00589",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00760",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00281",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00230",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00169",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00683",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 3.1
+        },
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00236",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00671",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00395",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00301",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00157",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00143",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 2.1
+        },
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00477",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00047",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00219",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00539",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00197",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00794",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00432",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00122",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00397",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00793",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00261",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 11.2
+        }
+      ]
+    },
+    {
+      "user_id": "u_00377",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00428",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00706",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00586",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 2.2
+        }
+      ]
+    },
+    {
+      "user_id": "u_00769",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 5.1
+        },
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00408",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00506",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00032",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00798",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00571",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00093",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00164",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00049",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00326",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 5.1
+        },
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00147",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 8.1
+        },
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00331",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00731",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00027",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00495",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00773",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00297",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00446",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00180",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00686",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00356",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00191",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00366",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 8.2
+        }
+      ]
+    },
+    {
+      "user_id": "u_00526",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00106",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00416",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00019",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 8.1
+        },
+        {
+          "campaign_id": "cmp_retention",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00796",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00575",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00648",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00695",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00605",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00562",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00362",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 8.1
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00059",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00398",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00685",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00741",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00590",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00530",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00693",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00522",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00187",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00003",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00510",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00733",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00461",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00229",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00259",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00409",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00298",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 5.2
+        }
+      ]
+    },
+    {
+      "user_id": "u_00277",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00222",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00464",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00523",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00736",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00031",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00299",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00166",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00234",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00783",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00327",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00540",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00716",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00422",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00248",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 5.199999999999999
+        }
+      ]
+    },
+    {
+      "user_id": "u_00725",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00370",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00480",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00557",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00737",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00140",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00644",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00705",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00472",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00585",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00194",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00543",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00260",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00555",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 3.1
+        },
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00516",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00577",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00609",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00118",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00692",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00022",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00148",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00661",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00591",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00583",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 3.1
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00289",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00406",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00745",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00024",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00193",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00768",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00425",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 5.1
+        },
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        },
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00014",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00759",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00775",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00621",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00511",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00676",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00385",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00436",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00256",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00754",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00363",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00182",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00334",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00651",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00204",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00628",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00375",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00371",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00457",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00134",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00209",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00181",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00079",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00057",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00343",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00393",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00550",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00468",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00746",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00074",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 5.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00217",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00265",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00657",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00696",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00357",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00482",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00200",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00761",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 2.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00663",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_retention",
+          "score": 3.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00679",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_spring_sale",
+          "score": 8.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00124",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00614",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_cross_sell",
+          "score": 1.1
+        }
+      ]
+    },
+    {
+      "user_id": "u_00188",
+      "recommended_campaigns": [
+        {
+          "campaign_id": "cmp_brand_awareness",
+          "score": 0.1
+        }
+      ]
+    }
+  ],
+  "engine": "standalone-implicit-scores"
+}

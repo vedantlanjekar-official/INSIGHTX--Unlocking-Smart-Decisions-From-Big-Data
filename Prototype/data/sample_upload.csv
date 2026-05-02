@@ -1,0 +1,6 @@
+user_id,clicks,impressions,time_spent,device,location,campaign_id
+u_demo_00001,3,18,42,mobile,US-NY,cmp_spring_sale
+u_demo_00002,1,9,120,desktop,US-CA,cmp_brand_awareness
+u_demo_00003,0,6,30,tablet,UK-LON,cmp_retention
+u_demo_00001,2,11,55,mobile,US-NY,cmp_cross_sell
+u_demo_00004,5,22,210,mobile,IN-MUM,cmp_spring_sale

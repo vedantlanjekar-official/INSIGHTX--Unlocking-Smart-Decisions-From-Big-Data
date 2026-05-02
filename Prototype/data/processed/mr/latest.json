@@ -1,0 +1,1955 @@
+{
+  "aggregates": {
+    "campaign:cmp_retention": {
+      "clicks": 246,
+      "impressions": 1609,
+      "time_spent": 2716,
+      "rows": 91
+    },
+    "user:u_00332": {
+      "clicks": 11,
+      "impressions": 83,
+      "time_spent": 143,
+      "rows": 4
+    },
+    "campaign:cmp_spring_sale": {
+      "clicks": 336,
+      "impressions": 2233,
+      "time_spent": 2861,
+      "rows": 109
+    },
+    "user:u_00060": {
+      "clicks": 8,
+      "impressions": 14,
+      "time_spent": 10,
+      "rows": 1
+    },
+    "campaign:cmp_cross_sell": {
+      "clicks": 283,
+      "impressions": 1976,
+      "time_spent": 2963,
+      "rows": 97
+    },
+    "user:u_00435": {
+      "clicks": 0,
+      "impressions": 37,
+      "time_spent": 14,
+      "rows": 1
+    },
+    "campaign:cmp_brand_awareness": {
+      "clicks": 268,
+      "impressions": 2258,
+      "time_spent": 2952,
+      "rows": 103
+    },
+    "user:u_00227": {
+      "clicks": 8,
+      "impressions": 17,
+      "time_spent": 81,
+      "rows": 2
+    },
+    "user:u_00596": {
+      "clicks": 3,
+      "impressions": 13,
+      "time_spent": 18,
+      "rows": 1
+    },
+    "user:u_00697": {
+      "clicks": 2,
+      "impressions": 21,
+      "time_spent": 15,
+      "rows": 1
+    },
+    "user:u_00185": {
+      "clicks": 3,
+      "impressions": 16,
+      "time_spent": 13,
+      "rows": 1
+    },
+    "user:u_00624": {
+      "clicks": 8,
+      "impressions": 8,
+      "time_spent": 24,
+      "rows": 1
+    },
+    "user:u_00041": {
+      "clicks": 8,
+      "impressions": 8,
+      "time_spent": 46,
+      "rows": 1
+    },
+    "user:u_00509": {
+      "clicks": 4,
+      "impressions": 50,
+      "time_spent": 39,
+      "rows": 2
+    },
+    "user:u_00592": {
+      "clicks": 8,
+      "impressions": 60,
+      "time_spent": 42,
+      "rows": 2
+    },
+    "user:u_00364": {
+      "clicks": 6,
+      "impressions": 34,
+      "time_spent": 68,
+      "rows": 2
+    },
+    "user:u_00401": {
+      "clicks": 8,
+      "impressions": 32,
+      "time_spent": 11,
+      "rows": 1
+    },
+    "user:u_00441": {
+      "clicks": 11,
+      "impressions": 21,
+      "time_spent": 58,
+      "rows": 2
+    },
+    "user:u_00155": {
+      "clicks": 4,
+      "impressions": 35,
+      "time_spent": 31,
+      "rows": 2
+    },
+    "user:u_00580": {
+      "clicks": 1,
+      "impressions": 9,
+      "time_spent": 36,
+      "rows": 1
+    },
+    "user:u_00799": {
+      "clicks": 8,
+      "impressions": 36,
+      "time_spent": 20,
+      "rows": 1
+    },
+    "user:u_00196": {
+      "clicks": 1,
+      "impressions": 38,
+      "time_spent": 44,
+      "rows": 2
+    },
+    "user:u_00581": {
+      "clicks": 1,
+      "impressions": 7,
+      "time_spent": 14,
+      "rows": 1
+    },
+    "user:u_00617": {
+      "clicks": 3,
+      "impressions": 19,
+      "time_spent": 36,
+      "rows": 2
+    },
+    "user:u_00088": {
+      "clicks": 1,
+      "impressions": 22,
+      "time_spent": 39,
+      "rows": 1
+    },
+    "user:u_00541": {
+      "clicks": 3,
+      "impressions": 44,
+      "time_spent": 40,
+      "rows": 2
+    },
+    "user:u_00172": {
+      "clicks": 2,
+      "impressions": 15,
+      "time_spent": 28,
+      "rows": 1
+    },
+    "user:u_00246": {
+      "clicks": 7,
+      "impressions": 49,
+      "time_spent": 22,
+      "rows": 2
+    },
+    "user:u_00287": {
+      "clicks": 2,
+      "impressions": 13,
+      "time_spent": 10,
+      "rows": 1
+    },
+    "user:u_00105": {
+      "clicks": 1,
+      "impressions": 13,
+      "time_spent": 17,
+      "rows": 1
+    },
+    "user:u_00669": {
+      "clicks": 1,
+      "impressions": 6,
+      "time_spent": 36,
+      "rows": 1
+    },
+    "user:u_00183": {
+      "clicks": 2,
+      "impressions": 22,
+      "time_spent": 37,
+      "rows": 1
+    },
+    "user:u_00131": {
+      "clicks": 0,
+      "impressions": 38,
+      "time_spent": 17,
+      "rows": 1
+    },
+    "user:u_00744": {
+      "clicks": 3,
+      "impressions": 34,
+      "time_spent": 33,
+      "rows": 1
+    },
+    "user:u_00218": {
+      "clicks": 1,
+      "impressions": 16,
+      "time_spent": 36,
+      "rows": 1
+    },
+    "user:u_00758": {
+      "clicks": 2,
+      "impressions": 30,
+      "time_spent": 60,
+      "rows": 1
+    },
+    "user:u_00156": {
+      "clicks": 5,
+      "impressions": 30,
+      "time_spent": 73,
+      "rows": 2
+    },
+    "user:u_00634": {
+      "clicks": 13,
+      "impressions": 45,
+      "time_spent": 76,
+      "rows": 2
+    },
+    "user:u_00284": {
+      "clicks": 0,
+      "impressions": 7,
+      "time_spent": 24,
+      "rows": 1
+    },
+    "user:u_00518": {
+      "clicks": 3,
+      "impressions": 13,
+      "time_spent": 35,
+      "rows": 1
+    },
+    "user:u_00536": {
+      "clicks": 12,
+      "impressions": 65,
+      "time_spent": 80,
+      "rows": 3
+    },
+    "user:u_00324": {
+      "clicks": 0,
+      "impressions": 16,
+      "time_spent": 22,
+      "rows": 1
+    },
+    "user:u_00659": {
+      "clicks": 8,
+      "impressions": 15,
+      "time_spent": 27,
+      "rows": 2
+    },
+    "user:u_00499": {
+      "clicks": 3,
+      "impressions": 55,
+      "time_spent": 79,
+      "rows": 2
+    },
+    "user:u_00201": {
+      "clicks": 2,
+      "impressions": 6,
+      "time_spent": 27,
+      "rows": 1
+    },
+    "user:u_00639": {
+      "clicks": 1,
+      "impressions": 5,
+      "time_spent": 13,
+      "rows": 1
+    },
+    "user:u_00433": {
+      "clicks": 6,
+      "impressions": 44,
+      "time_spent": 40,
+      "rows": 2
+    },
+    "user:u_00286": {
+      "clicks": 0,
+      "impressions": 12,
+      "time_spent": 22,
+      "rows": 1
+    },
+    "user:u_00623": {
+      "clicks": 13,
+      "impressions": 31,
+      "time_spent": 27,
+      "rows": 2
+    },
+    "user:u_00275": {
+      "clicks": 5,
+      "impressions": 20,
+      "time_spent": 41,
+      "rows": 2
+    },
+    "user:u_00186": {
+      "clicks": 1,
+      "impressions": 20,
+      "time_spent": 32,
+      "rows": 1
+    },
+    "user:u_00689": {
+      "clicks": 1,
+      "impressions": 37,
+      "time_spent": 62,
+      "rows": 2
+    },
+    "user:u_00109": {
+      "clicks": 3,
+      "impressions": 28,
+      "time_spent": 34,
+      "rows": 1
+    },
+    "user:u_00351": {
+      "clicks": 9,
+      "impressions": 41,
+      "time_spent": 45,
+      "rows": 2
+    },
+    "user:u_00641": {
+      "clicks": 5,
+      "impressions": 17,
+      "time_spent": 22,
+      "rows": 1
+    },
+    "user:u_00249": {
+      "clicks": 4,
+      "impressions": 16,
+      "time_spent": 48,
+      "rows": 2
+    },
+    "user:u_00337": {
+      "clicks": 8,
+      "impressions": 36,
+      "time_spent": 20,
+      "rows": 1
+    },
+    "user:u_00002": {
+      "clicks": 1,
+      "impressions": 6,
+      "time_spent": 23,
+      "rows": 1
+    },
+    "user:u_00271": {
+      "clicks": 13,
+      "impressions": 18,
+      "time_spent": 56,
+      "rows": 2
+    },
+    "user:u_00239": {
+      "clicks": 0,
+      "impressions": 34,
+      "time_spent": 37,
+      "rows": 1
+    },
+    "user:u_00507": {
+      "clicks": 4,
+      "impressions": 74,
+      "time_spent": 57,
+      "rows": 2
+    },
+    "user:u_00537": {
+      "clicks": 5,
+      "impressions": 37,
+      "time_spent": 55,
+      "rows": 1
+    },
+    "user:u_00043": {
+      "clicks": 1,
+      "impressions": 24,
+      "time_spent": 52,
+      "rows": 1
+    },
+    "user:u_00545": {
+      "clicks": 3,
+      "impressions": 32,
+      "time_spent": 15,
+      "rows": 1
+    },
+    "user:u_00755": {
+      "clicks": 2,
+      "impressions": 5,
+      "time_spent": 39,
+      "rows": 1
+    },
+    "user:u_00392": {
+      "clicks": 0,
+      "impressions": 19,
+      "time_spent": 50,
+      "rows": 1
+    },
+    "user:u_00151": {
+      "clicks": 4,
+      "impressions": 59,
+      "time_spent": 56,
+      "rows": 2
+    },
+    "user:u_00478": {
+      "clicks": 5,
+      "impressions": 36,
+      "time_spent": 19,
+      "rows": 1
+    },
+    "user:u_00216": {
+      "clicks": 0,
+      "impressions": 6,
+      "time_spent": 11,
+      "rows": 1
+    },
+    "user:u_00116": {
+      "clicks": 6,
+      "impressions": 44,
+      "time_spent": 47,
+      "rows": 2
+    },
+    "user:u_00504": {
+      "clicks": 3,
+      "impressions": 26,
+      "time_spent": 19,
+      "rows": 1
+    },
+    "user:u_00340": {
+      "clicks": 0,
+      "impressions": 22,
+      "time_spent": 36,
+      "rows": 1
+    },
+    "user:u_00382": {
+      "clicks": 0,
+      "impressions": 25,
+      "time_spent": 19,
+      "rows": 1
+    },
+    "user:u_00053": {
+      "clicks": 5,
+      "impressions": 19,
+      "time_spent": 28,
+      "rows": 1
+    },
+    "user:u_00792": {
+      "clicks": 3,
+      "impressions": 43,
+      "time_spent": 127,
+      "rows": 2
+    },
+    "user:u_00750": {
+      "clicks": 2,
+      "impressions": 40,
+      "time_spent": 50,
+      "rows": 1
+    },
+    "user:u_00564": {
+      "clicks": 6,
+      "impressions": 53,
+      "time_spent": 33,
+      "rows": 2
+    },
+    "user:u_00245": {
+      "clicks": 2,
+      "impressions": 68,
+      "time_spent": 43,
+      "rows": 2
+    },
+    "user:u_00513": {
+      "clicks": 8,
+      "impressions": 32,
+      "time_spent": 26,
+      "rows": 1
+    },
+    "user:u_00561": {
+      "clicks": 1,
+      "impressions": 6,
+      "time_spent": 11,
+      "rows": 1
+    },
+    "user:u_00584": {
+      "clicks": 1,
+      "impressions": 2,
+      "time_spent": 38,
+      "rows": 1
+    },
+    "user:u_00347": {
+      "clicks": 5,
+      "impressions": 33,
+      "time_spent": 76,
+      "rows": 2
+    },
+    "user:u_00255": {
+      "clicks": 17,
+      "impressions": 111,
+      "time_spent": 104,
+      "rows": 4
+    },
+    "user:u_00727": {
+      "clicks": 5,
+      "impressions": 31,
+      "time_spent": 63,
+      "rows": 1
+    },
+    "user:u_00565": {
+      "clicks": 6,
+      "impressions": 16,
+      "time_spent": 64,
+      "rows": 2
+    },
+    "user:u_00258": {
+      "clicks": 2,
+      "impressions": 28,
+      "time_spent": 30,
+      "rows": 1
+    },
+    "user:u_00268": {
+      "clicks": 1,
+      "impressions": 39,
+      "time_spent": 7,
+      "rows": 1
+    },
+    "user:u_00253": {
+      "clicks": 0,
+      "impressions": 27,
+      "time_spent": 33,
+      "rows": 1
+    },
+    "user:u_00691": {
+      "clicks": 3,
+      "impressions": 6,
+      "time_spent": 11,
+      "rows": 1
+    },
+    "user:u_00713": {
+      "clicks": 2,
+      "impressions": 38,
+      "time_spent": 59,
+      "rows": 2
+    },
+    "user:u_00508": {
+      "clicks": 8,
+      "impressions": 20,
+      "time_spent": 34,
+      "rows": 1
+    },
+    "user:u_00303": {
+      "clicks": 1,
+      "impressions": 40,
+      "time_spent": 24,
+      "rows": 1
+    },
+    "user:u_00682": {
+      "clicks": 0,
+      "impressions": 39,
+      "time_spent": 13,
+      "rows": 1
+    },
+    "user:u_00054": {
+      "clicks": 5,
+      "impressions": 12,
+      "time_spent": 8,
+      "rows": 1
+    },
+    "user:u_00338": {
+      "clicks": 1,
+      "impressions": 34,
+      "time_spent": 32,
+      "rows": 1
+    },
+    "user:u_00112": {
+      "clicks": 0,
+      "impressions": 55,
+      "time_spent": 147,
+      "rows": 3
+    },
+    "user:u_00788": {
+      "clicks": 6,
+      "impressions": 37,
+      "time_spent": 50,
+      "rows": 2
+    },
+    "user:u_00756": {
+      "clicks": 8,
+      "impressions": 8,
+      "time_spent": 29,
+      "rows": 1
+    },
+    "user:u_00036": {
+      "clicks": 2,
+      "impressions": 4,
+      "time_spent": 9,
+      "rows": 1
+    },
+    "user:u_00344": {
+      "clicks": 8,
+      "impressions": 40,
+      "time_spent": 11,
+      "rows": 1
+    },
+    "user:u_00240": {
+      "clicks": 1,
+      "impressions": 30,
+      "time_spent": 52,
+      "rows": 1
+    },
+    "user:u_00611": {
+      "clicks": 0,
+      "impressions": 13,
+      "time_spent": 21,
+      "rows": 1
+    },
+    "user:u_00566": {
+      "clicks": 2,
+      "impressions": 11,
+      "time_spent": 24,
+      "rows": 1
+    },
+    "user:u_00427": {
+      "clicks": 2,
+      "impressions": 16,
+      "time_spent": 29,
+      "rows": 1
+    },
+    "user:u_00593": {
+      "clicks": 1,
+      "impressions": 5,
+      "time_spent": 24,
+      "rows": 1
+    },
+    "user:u_00005": {
+      "clicks": 4,
+      "impressions": 52,
+      "time_spent": 49,
+      "rows": 2
+    },
+    "user:u_00598": {
+      "clicks": 1,
+      "impressions": 5,
+      "time_spent": 9,
+      "rows": 1
+    },
+    "user:u_00653": {
+      "clicks": 3,
+      "impressions": 40,
+      "time_spent": 20,
+      "rows": 1
+    },
+    "user:u_00262": {
+      "clicks": 0,
+      "impressions": 14,
+      "time_spent": 21,
+      "rows": 1
+    },
+    "user:u_00033": {
+      "clicks": 5,
+      "impressions": 36,
+      "time_spent": 23,
+      "rows": 1
+    },
+    "user:u_00168": {
+      "clicks": 10,
+      "impressions": 34,
+      "time_spent": 47,
+      "rows": 2
+    },
+    "user:u_00764": {
+      "clicks": 8,
+      "impressions": 55,
+      "time_spent": 42,
+      "rows": 2
+    },
+    "user:u_00415": {
+      "clicks": 1,
+      "impressions": 1,
+      "time_spent": 22,
+      "rows": 1
+    },
+    "user:u_00374": {
+      "clicks": 2,
+      "impressions": 11,
+      "time_spent": 19,
+      "rows": 1
+    },
+    "user:u_00291": {
+      "clicks": 2,
+      "impressions": 39,
+      "time_spent": 43,
+      "rows": 2
+    },
+    "user:u_00045": {
+      "clicks": 8,
+      "impressions": 31,
+      "time_spent": 15,
+      "rows": 1
+    },
+    "user:u_00730": {
+      "clicks": 3,
+      "impressions": 45,
+      "time_spent": 79,
+      "rows": 2
+    },
+    "user:u_00485": {
+      "clicks": 3,
+      "impressions": 19,
+      "time_spent": 26,
+      "rows": 2
+    },
+    "user:u_00576": {
+      "clicks": 5,
+      "impressions": 5,
+      "time_spent": 31,
+      "rows": 1
+    },
+    "user:u_00431": {
+      "clicks": 1,
+      "impressions": 16,
+      "time_spent": 19,
+      "rows": 1
+    },
+    "user:u_00004": {
+      "clicks": 3,
+      "impressions": 32,
+      "time_spent": 22,
+      "rows": 1
+    },
+    "user:u_00652": {
+      "clicks": 12,
+      "impressions": 70,
+      "time_spent": 132,
+      "rows": 3
+    },
+    "user:u_00068": {
+      "clicks": 16,
+      "impressions": 36,
+      "time_spent": 61,
+      "rows": 2
+    },
+    "user:u_00360": {
+      "clicks": 11,
+      "impressions": 29,
+      "time_spent": 30,
+      "rows": 2
+    },
+    "user:u_00607": {
+      "clicks": 1,
+      "impressions": 33,
+      "time_spent": 15,
+      "rows": 1
+    },
+    "user:u_00369": {
+      "clicks": 8,
+      "impressions": 29,
+      "time_spent": 28,
+      "rows": 1
+    },
+    "user:u_00381": {
+      "clicks": 1,
+      "impressions": 24,
+      "time_spent": 27,
+      "rows": 1
+    },
+    "user:u_00631": {
+      "clicks": 5,
+      "impressions": 5,
+      "time_spent": 15,
+      "rows": 1
+    },
+    "user:u_00035": {
+      "clicks": 1,
+      "impressions": 25,
+      "time_spent": 90,
+      "rows": 2
+    },
+    "user:u_00501": {
+      "clicks": 1,
+      "impressions": 3,
+      "time_spent": 20,
+      "rows": 1
+    },
+    "user:u_00309": {
+      "clicks": 8,
+      "impressions": 54,
+      "time_spent": 26,
+      "rows": 2
+    },
+    "user:u_00250": {
+      "clicks": 15,
+      "impressions": 87,
+      "time_spent": 38,
+      "rows": 3
+    },
+    "user:u_00170": {
+      "clicks": 8,
+      "impressions": 8,
+      "time_spent": 16,
+      "rows": 1
+    },
+    "user:u_00424": {
+      "clicks": 1,
+      "impressions": 39,
+      "time_spent": 37,
+      "rows": 1
+    },
+    "user:u_00308": {
+      "clicks": 3,
+      "impressions": 31,
+      "time_spent": 98,
+      "rows": 1
+    },
+    "user:u_00232": {
+      "clicks": 9,
+      "impressions": 43,
+      "time_spent": 28,
+      "rows": 2
+    },
+    "user:u_00267": {
+      "clicks": 8,
+      "impressions": 13,
+      "time_spent": 5,
+      "rows": 1
+    },
+    "user:u_00646": {
+      "clicks": 14,
+      "impressions": 74,
+      "time_spent": 51,
+      "rows": 3
+    },
+    "user:u_00743": {
+      "clicks": 1,
+      "impressions": 20,
+      "time_spent": 40,
+      "rows": 1
+    },
+    "user:u_00034": {
+      "clicks": 0,
+      "impressions": 7,
+      "time_spent": 28,
+      "rows": 1
+    },
+    "user:u_00142": {
+      "clicks": 8,
+      "impressions": 8,
+      "time_spent": 71,
+      "rows": 2
+    },
+    "user:u_00547": {
+      "clicks": 8,
+      "impressions": 8,
+      "time_spent": 34,
+      "rows": 1
+    },
+    "user:u_00101": {
+      "clicks": 5,
+      "impressions": 14,
+      "time_spent": 17,
+      "rows": 1
+    },
+    "user:u_00290": {
+      "clicks": 0,
+      "impressions": 24,
+      "time_spent": 29,
+      "rows": 1
+    },
+    "user:u_00447": {
+      "clicks": 2,
+      "impressions": 7,
+      "time_spent": 14,
+      "rows": 1
+    },
+    "user:u_00295": {
+      "clicks": 1,
+      "impressions": 1,
+      "time_spent": 25,
+      "rows": 1
+    },
+    "user:u_00098": {
+      "clicks": 2,
+      "impressions": 16,
+      "time_spent": 87,
+      "rows": 2
+    },
+    "user:u_00220": {
+      "clicks": 8,
+      "impressions": 15,
+      "time_spent": 24,
+      "rows": 1
+    },
+    "user:u_00714": {
+      "clicks": 3,
+      "impressions": 7,
+      "time_spent": 30,
+      "rows": 1
+    },
+    "user:u_00662": {
+      "clicks": 0,
+      "impressions": 14,
+      "time_spent": 17,
+      "rows": 1
+    },
+    "user:u_00335": {
+      "clicks": 2,
+      "impressions": 29,
+      "time_spent": 46,
+      "rows": 1
+    },
+    "user:u_00242": {
+      "clicks": 1,
+      "impressions": 13,
+      "time_spent": 30,
+      "rows": 1
+    },
+    "user:u_00305": {
+      "clicks": 2,
+      "impressions": 13,
+      "time_spent": 23,
+      "rows": 1
+    },
+    "user:u_00023": {
+      "clicks": 1,
+      "impressions": 39,
+      "time_spent": 40,
+      "rows": 1
+    },
+    "user:u_00740": {
+      "clicks": 3,
+      "impressions": 38,
+      "time_spent": 76,
+      "rows": 1
+    },
+    "user:u_00321": {
+      "clicks": 1,
+      "impressions": 7,
+      "time_spent": 41,
+      "rows": 1
+    },
+    "user:u_00434": {
+      "clicks": 2,
+      "impressions": 2,
+      "time_spent": 30,
+      "rows": 1
+    },
+    "user:u_00011": {
+      "clicks": 2,
+      "impressions": 49,
+      "time_spent": 45,
+      "rows": 2
+    },
+    "user:u_00589": {
+      "clicks": 2,
+      "impressions": 14,
+      "time_spent": 38,
+      "rows": 1
+    },
+    "user:u_00760": {
+      "clicks": 8,
+      "impressions": 14,
+      "time_spent": 30,
+      "rows": 1
+    },
+    "user:u_00281": {
+      "clicks": 2,
+      "impressions": 4,
+      "time_spent": 10,
+      "rows": 1
+    },
+    "user:u_00230": {
+      "clicks": 1,
+      "impressions": 26,
+      "time_spent": 63,
+      "rows": 1
+    },
+    "user:u_00169": {
+      "clicks": 3,
+      "impressions": 7,
+      "time_spent": 72,
+      "rows": 2
+    },
+    "user:u_00683": {
+      "clicks": 4,
+      "impressions": 57,
+      "time_spent": 67,
+      "rows": 2
+    },
+    "user:u_00236": {
+      "clicks": 1,
+      "impressions": 25,
+      "time_spent": 34,
+      "rows": 1
+    },
+    "user:u_00671": {
+      "clicks": 1,
+      "impressions": 31,
+      "time_spent": 23,
+      "rows": 1
+    },
+    "user:u_00395": {
+      "clicks": 0,
+      "impressions": 37,
+      "time_spent": 28,
+      "rows": 1
+    },
+    "user:u_00301": {
+      "clicks": 1,
+      "impressions": 7,
+      "time_spent": 42,
+      "rows": 1
+    },
+    "user:u_00157": {
+      "clicks": 1,
+      "impressions": 26,
+      "time_spent": 35,
+      "rows": 1
+    },
+    "user:u_00143": {
+      "clicks": 4,
+      "impressions": 62,
+      "time_spent": 60,
+      "rows": 2
+    },
+    "user:u_00477": {
+      "clicks": 2,
+      "impressions": 27,
+      "time_spent": 14,
+      "rows": 1
+    },
+    "user:u_00047": {
+      "clicks": 3,
+      "impressions": 22,
+      "time_spent": 34,
+      "rows": 1
+    },
+    "user:u_00219": {
+      "clicks": 5,
+      "impressions": 9,
+      "time_spent": 7,
+      "rows": 1
+    },
+    "user:u_00539": {
+      "clicks": 3,
+      "impressions": 14,
+      "time_spent": 17,
+      "rows": 1
+    },
+    "user:u_00197": {
+      "clicks": 1,
+      "impressions": 39,
+      "time_spent": 36,
+      "rows": 2
+    },
+    "user:u_00794": {
+      "clicks": 1,
+      "impressions": 1,
+      "time_spent": 11,
+      "rows": 1
+    },
+    "user:u_00432": {
+      "clicks": 0,
+      "impressions": 2,
+      "time_spent": 20,
+      "rows": 1
+    },
+    "user:u_00122": {
+      "clicks": 5,
+      "impressions": 27,
+      "time_spent": 63,
+      "rows": 1
+    },
+    "user:u_00397": {
+      "clicks": 3,
+      "impressions": 10,
+      "time_spent": 23,
+      "rows": 1
+    },
+    "user:u_00793": {
+      "clicks": 5,
+      "impressions": 10,
+      "time_spent": 31,
+      "rows": 1
+    },
+    "user:u_00261": {
+      "clicks": 11,
+      "impressions": 11,
+      "time_spent": 53,
+      "rows": 2
+    },
+    "user:u_00377": {
+      "clicks": 8,
+      "impressions": 29,
+      "time_spent": 23,
+      "rows": 1
+    },
+    "user:u_00428": {
+      "clicks": 2,
+      "impressions": 29,
+      "time_spent": 27,
+      "rows": 1
+    },
+    "user:u_00706": {
+      "clicks": 0,
+      "impressions": 17,
+      "time_spent": 18,
+      "rows": 1
+    },
+    "user:u_00586": {
+      "clicks": 2,
+      "impressions": 54,
+      "time_spent": 85,
+      "rows": 2
+    },
+    "user:u_00769": {
+      "clicks": 6,
+      "impressions": 32,
+      "time_spent": 78,
+      "rows": 2
+    },
+    "user:u_00408": {
+      "clicks": 3,
+      "impressions": 17,
+      "time_spent": 56,
+      "rows": 1
+    },
+    "user:u_00506": {
+      "clicks": 2,
+      "impressions": 7,
+      "time_spent": 19,
+      "rows": 1
+    },
+    "user:u_00032": {
+      "clicks": 1,
+      "impressions": 34,
+      "time_spent": 27,
+      "rows": 1
+    },
+    "user:u_00798": {
+      "clicks": 1,
+      "impressions": 7,
+      "time_spent": 16,
+      "rows": 1
+    },
+    "user:u_00571": {
+      "clicks": 2,
+      "impressions": 30,
+      "time_spent": 22,
+      "rows": 1
+    },
+    "user:u_00093": {
+      "clicks": 1,
+      "impressions": 37,
+      "time_spent": 18,
+      "rows": 1
+    },
+    "user:u_00164": {
+      "clicks": 2,
+      "impressions": 16,
+      "time_spent": 12,
+      "rows": 1
+    },
+    "user:u_00049": {
+      "clicks": 1,
+      "impressions": 33,
+      "time_spent": 45,
+      "rows": 1
+    },
+    "user:u_00326": {
+      "clicks": 7,
+      "impressions": 18,
+      "time_spent": 79,
+      "rows": 2
+    },
+    "user:u_00147": {
+      "clicks": 10,
+      "impressions": 14,
+      "time_spent": 35,
+      "rows": 2
+    },
+    "user:u_00331": {
+      "clicks": 5,
+      "impressions": 31,
+      "time_spent": 13,
+      "rows": 1
+    },
+    "user:u_00731": {
+      "clicks": 2,
+      "impressions": 10,
+      "time_spent": 22,
+      "rows": 1
+    },
+    "user:u_00027": {
+      "clicks": 1,
+      "impressions": 19,
+      "time_spent": 19,
+      "rows": 1
+    },
+    "user:u_00495": {
+      "clicks": 1,
+      "impressions": 33,
+      "time_spent": 30,
+      "rows": 1
+    },
+    "user:u_00773": {
+      "clicks": 1,
+      "impressions": 24,
+      "time_spent": 22,
+      "rows": 1
+    },
+    "user:u_00297": {
+      "clicks": 2,
+      "impressions": 11,
+      "time_spent": 20,
+      "rows": 1
+    },
+    "user:u_00446": {
+      "clicks": 0,
+      "impressions": 27,
+      "time_spent": 12,
+      "rows": 1
+    },
+    "user:u_00180": {
+      "clicks": 1,
+      "impressions": 6,
+      "time_spent": 66,
+      "rows": 1
+    },
+    "user:u_00686": {
+      "clicks": 5,
+      "impressions": 13,
+      "time_spent": 27,
+      "rows": 1
+    },
+    "user:u_00356": {
+      "clicks": 1,
+      "impressions": 32,
+      "time_spent": 12,
+      "rows": 1
+    },
+    "user:u_00191": {
+      "clicks": 3,
+      "impressions": 24,
+      "time_spent": 42,
+      "rows": 1
+    },
+    "user:u_00366": {
+      "clicks": 8,
+      "impressions": 55,
+      "time_spent": 78,
+      "rows": 2
+    },
+    "user:u_00526": {
+      "clicks": 0,
+      "impressions": 35,
+      "time_spent": 14,
+      "rows": 1
+    },
+    "user:u_00106": {
+      "clicks": 1,
+      "impressions": 36,
+      "time_spent": 31,
+      "rows": 1
+    },
+    "user:u_00416": {
+      "clicks": 8,
+      "impressions": 35,
+      "time_spent": 48,
+      "rows": 1
+    },
+    "user:u_00019": {
+      "clicks": 11,
+      "impressions": 28,
+      "time_spent": 66,
+      "rows": 2
+    },
+    "user:u_00796": {
+      "clicks": 2,
+      "impressions": 26,
+      "time_spent": 16,
+      "rows": 1
+    },
+    "user:u_00575": {
+      "clicks": 0,
+      "impressions": 34,
+      "time_spent": 7,
+      "rows": 1
+    },
+    "user:u_00648": {
+      "clicks": 0,
+      "impressions": 7,
+      "time_spent": 25,
+      "rows": 1
+    },
+    "user:u_00695": {
+      "clicks": 3,
+      "impressions": 35,
+      "time_spent": 20,
+      "rows": 1
+    },
+    "user:u_00605": {
+      "clicks": 2,
+      "impressions": 10,
+      "time_spent": 21,
+      "rows": 1
+    },
+    "user:u_00562": {
+      "clicks": 5,
+      "impressions": 30,
+      "time_spent": 43,
+      "rows": 1
+    },
+    "user:u_00362": {
+      "clicks": 9,
+      "impressions": 39,
+      "time_spent": 58,
+      "rows": 2
+    },
+    "user:u_00059": {
+      "clicks": 5,
+      "impressions": 11,
+      "time_spent": 28,
+      "rows": 1
+    },
+    "user:u_00398": {
+      "clicks": 5,
+      "impressions": 23,
+      "time_spent": 32,
+      "rows": 1
+    },
+    "user:u_00685": {
+      "clicks": 2,
+      "impressions": 13,
+      "time_spent": 54,
+      "rows": 1
+    },
+    "user:u_00741": {
+      "clicks": 2,
+      "impressions": 23,
+      "time_spent": 19,
+      "rows": 1
+    },
+    "user:u_00590": {
+      "clicks": 2,
+      "impressions": 15,
+      "time_spent": 7,
+      "rows": 1
+    },
+    "user:u_00530": {
+      "clicks": 5,
+      "impressions": 28,
+      "time_spent": 20,
+      "rows": 1
+    },
+    "user:u_00693": {
+      "clicks": 0,
+      "impressions": 15,
+      "time_spent": 12,
+      "rows": 1
+    },
+    "user:u_00522": {
+      "clicks": 8,
+      "impressions": 27,
+      "time_spent": 32,
+      "rows": 1
+    },
+    "user:u_00187": {
+      "clicks": 0,
+      "impressions": 37,
+      "time_spent": 28,
+      "rows": 1
+    },
+    "user:u_00003": {
+      "clicks": 1,
+      "impressions": 36,
+      "time_spent": 57,
+      "rows": 1
+    },
+    "user:u_00510": {
+      "clicks": 5,
+      "impressions": 37,
+      "time_spent": 12,
+      "rows": 1
+    },
+    "user:u_00733": {
+      "clicks": 1,
+      "impressions": 18,
+      "time_spent": 15,
+      "rows": 1
+    },
+    "user:u_00461": {
+      "clicks": 3,
+      "impressions": 3,
+      "time_spent": 201,
+      "rows": 1
+    },
+    "user:u_00229": {
+      "clicks": 0,
+      "impressions": 38,
+      "time_spent": 41,
+      "rows": 1
+    },
+    "user:u_00259": {
+      "clicks": 8,
+      "impressions": 32,
+      "time_spent": 43,
+      "rows": 1
+    },
+    "user:u_00409": {
+      "clicks": 8,
+      "impressions": 32,
+      "time_spent": 14,
+      "rows": 1
+    },
+    "user:u_00298": {
+      "clicks": 5,
+      "impressions": 48,
+      "time_spent": 31,
+      "rows": 2
+    },
+    "user:u_00277": {
+      "clicks": 2,
+      "impressions": 9,
+      "time_spent": 27,
+      "rows": 1
+    },
+    "user:u_00222": {
+      "clicks": 5,
+      "impressions": 25,
+      "time_spent": 33,
+      "rows": 1
+    },
+    "user:u_00464": {
+      "clicks": 3,
+      "impressions": 17,
+      "time_spent": 29,
+      "rows": 1
+    },
+    "user:u_00523": {
+      "clicks": 1,
+      "impressions": 8,
+      "time_spent": 30,
+      "rows": 1
+    },
+    "user:u_00736": {
+      "clicks": 3,
+      "impressions": 20,
+      "time_spent": 60,
+      "rows": 1
+    },
+    "user:u_00031": {
+      "clicks": 2,
+      "impressions": 23,
+      "time_spent": 36,
+      "rows": 1
+    },
+    "user:u_00299": {
+      "clicks": 1,
+      "impressions": 39,
+      "time_spent": 56,
+      "rows": 1
+    },
+    "user:u_00166": {
+      "clicks": 2,
+      "impressions": 20,
+      "time_spent": 6,
+      "rows": 1
+    },
+    "user:u_00234": {
+      "clicks": 3,
+      "impressions": 34,
+      "time_spent": 15,
+      "rows": 1
+    },
+    "user:u_00783": {
+      "clicks": 5,
+      "impressions": 19,
+      "time_spent": 32,
+      "rows": 1
+    },
+    "user:u_00327": {
+      "clicks": 1,
+      "impressions": 23,
+      "time_spent": 32,
+      "rows": 1
+    },
+    "user:u_00540": {
+      "clicks": 0,
+      "impressions": 28,
+      "time_spent": 22,
+      "rows": 1
+    },
+    "user:u_00716": {
+      "clicks": 1,
+      "impressions": 33,
+      "time_spent": 24,
+      "rows": 1
+    },
+    "user:u_00422": {
+      "clicks": 0,
+      "impressions": 20,
+      "time_spent": 7,
+      "rows": 1
+    },
+    "user:u_00248": {
+      "clicks": 5,
+      "impressions": 38,
+      "time_spent": 35,
+      "rows": 2
+    },
+    "user:u_00725": {
+      "clicks": 1,
+      "impressions": 37,
+      "time_spent": 11,
+      "rows": 1
+    },
+    "user:u_00370": {
+      "clicks": 2,
+      "impressions": 3,
+      "time_spent": 13,
+      "rows": 1
+    },
+    "user:u_00480": {
+      "clicks": 8,
+      "impressions": 32,
+      "time_spent": 11,
+      "rows": 1
+    },
+    "user:u_00557": {
+      "clicks": 1,
+      "impressions": 23,
+      "time_spent": 82,
+      "rows": 1
+    },
+    "user:u_00737": {
+      "clicks": 5,
+      "impressions": 40,
+      "time_spent": 19,
+      "rows": 1
+    },
+    "user:u_00140": {
+      "clicks": 3,
+      "impressions": 24,
+      "time_spent": 39,
+      "rows": 1
+    },
+    "user:u_00644": {
+      "clicks": 8,
+      "impressions": 26,
+      "time_spent": 24,
+      "rows": 1
+    },
+    "user:u_00705": {
+      "clicks": 1,
+      "impressions": 9,
+      "time_spent": 5,
+      "rows": 1
+    },
+    "user:u_00472": {
+      "clicks": 2,
+      "impressions": 35,
+      "time_spent": 47,
+      "rows": 1
+    },
+    "user:u_00585": {
+      "clicks": 2,
+      "impressions": 24,
+      "time_spent": 23,
+      "rows": 1
+    },
+    "user:u_00194": {
+      "clicks": 1,
+      "impressions": 29,
+      "time_spent": 30,
+      "rows": 1
+    },
+    "user:u_00543": {
+      "clicks": 1,
+      "impressions": 29,
+      "time_spent": 21,
+      "rows": 1
+    },
+    "user:u_00260": {
+      "clicks": 3,
+      "impressions": 13,
+      "time_spent": 25,
+      "rows": 1
+    },
+    "user:u_00555": {
+      "clicks": 3,
+      "impressions": 27,
+      "time_spent": 70,
+      "rows": 2
+    },
+    "user:u_00516": {
+      "clicks": 3,
+      "impressions": 8,
+      "time_spent": 25,
+      "rows": 1
+    },
+    "user:u_00577": {
+      "clicks": 2,
+      "impressions": 6,
+      "time_spent": 13,
+      "rows": 1
+    },
+    "user:u_00609": {
+      "clicks": 8,
+      "impressions": 30,
+      "time_spent": 12,
+      "rows": 1
+    },
+    "user:u_00118": {
+      "clicks": 8,
+      "impressions": 23,
+      "time_spent": 6,
+      "rows": 1
+    },
+    "user:u_00692": {
+      "clicks": 1,
+      "impressions": 23,
+      "time_spent": 13,
+      "rows": 1
+    },
+    "user:u_00022": {
+      "clicks": 2,
+      "impressions": 5,
+      "time_spent": 35,
+      "rows": 1
+    },
+    "user:u_00148": {
+      "clicks": 3,
+      "impressions": 17,
+      "time_spent": 27,
+      "rows": 1
+    },
+    "user:u_00661": {
+      "clicks": 3,
+      "impressions": 26,
+      "time_spent": 35,
+      "rows": 1
+    },
+    "user:u_00591": {
+      "clicks": 2,
+      "impressions": 23,
+      "time_spent": 18,
+      "rows": 1
+    },
+    "user:u_00583": {
+      "clicks": 5,
+      "impressions": 71,
+      "time_spent": 66,
+      "rows": 2
+    },
+    "user:u_00289": {
+      "clicks": 5,
+      "impressions": 16,
+      "time_spent": 32,
+      "rows": 1
+    },
+    "user:u_00406": {
+      "clicks": 3,
+      "impressions": 20,
+      "time_spent": 71,
+      "rows": 1
+    },
+    "user:u_00745": {
+      "clicks": 3,
+      "impressions": 22,
+      "time_spent": 14,
+      "rows": 1
+    },
+    "user:u_00024": {
+      "clicks": 5,
+      "impressions": 18,
+      "time_spent": 10,
+      "rows": 1
+    },
+    "user:u_00193": {
+      "clicks": 1,
+      "impressions": 1,
+      "time_spent": 158,
+      "rows": 1
+    },
+    "user:u_00768": {
+      "clicks": 0,
+      "impressions": 32,
+      "time_spent": 18,
+      "rows": 1
+    },
+    "user:u_00425": {
+      "clicks": 7,
+      "impressions": 49,
+      "time_spent": 128,
+      "rows": 3
+    },
+    "user:u_00014": {
+      "clicks": 0,
+      "impressions": 21,
+      "time_spent": 34,
+      "rows": 1
+    },
+    "user:u_00759": {
+      "clicks": 3,
+      "impressions": 31,
+      "time_spent": 82,
+      "rows": 1
+    },
+    "user:u_00775": {
+      "clicks": 8,
+      "impressions": 8,
+      "time_spent": 28,
+      "rows": 1
+    },
+    "user:u_00621": {
+      "clicks": 2,
+      "impressions": 10,
+      "time_spent": 25,
+      "rows": 1
+    },
+    "user:u_00511": {
+      "clicks": 1,
+      "impressions": 23,
+      "time_spent": 48,
+      "rows": 1
+    },
+    "user:u_00676": {
+      "clicks": 5,
+      "impressions": 5,
+      "time_spent": 32,
+      "rows": 1
+    },
+    "user:u_00385": {
+      "clicks": 8,
+      "impressions": 15,
+      "time_spent": 32,
+      "rows": 1
+    },
+    "user:u_00436": {
+      "clicks": 3,
+      "impressions": 20,
+      "time_spent": 53,
+      "rows": 1
+    },
+    "user:u_00256": {
+      "clicks": 1,
+      "impressions": 40,
+      "time_spent": 29,
+      "rows": 1
+    },
+    "user:u_00754": {
+      "clicks": 2,
+      "impressions": 29,
+      "time_spent": 32,
+      "rows": 1
+    },
+    "user:u_00363": {
+      "clicks": 5,
+      "impressions": 5,
+      "time_spent": 20,
+      "rows": 1
+    },
+    "user:u_00182": {
+      "clicks": 0,
+      "impressions": 18,
+      "time_spent": 24,
+      "rows": 1
+    },
+    "user:u_00334": {
+      "clicks": 3,
+      "impressions": 30,
+      "time_spent": 27,
+      "rows": 1
+    },
+    "user:u_00651": {
+      "clicks": 0,
+      "impressions": 39,
+      "time_spent": 26,
+      "rows": 1
+    },
+    "user:u_00204": {
+      "clicks": 3,
+      "impressions": 6,
+      "time_spent": 32,
+      "rows": 1
+    },
+    "user:u_00628": {
+      "clicks": 5,
+      "impressions": 17,
+      "time_spent": 54,
+      "rows": 1
+    },
+    "user:u_00375": {
+      "clicks": 1,
+      "impressions": 12,
+      "time_spent": 8,
+      "rows": 1
+    },
+    "user:u_00371": {
+      "clicks": 5,
+      "impressions": 28,
+      "time_spent": 15,
+      "rows": 1
+    },
+    "user:u_00457": {
+      "clicks": 3,
+      "impressions": 29,
+      "time_spent": 41,
+      "rows": 1
+    },
+    "user:u_00134": {
+      "clicks": 2,
+      "impressions": 34,
+      "time_spent": 37,
+      "rows": 1
+    },
+    "user:u_00209": {
+      "clicks": 1,
+      "impressions": 5,
+      "time_spent": 11,
+      "rows": 1
+    },
+    "user:u_00181": {
+      "clicks": 8,
+      "impressions": 29,
+      "time_spent": 21,
+      "rows": 1
+    },
+    "user:u_00079": {
+      "clicks": 3,
+      "impressions": 3,
+      "time_spent": 44,
+      "rows": 1
+    },
+    "user:u_00057": {
+      "clicks": 3,
+      "impressions": 27,
+      "time_spent": 37,
+      "rows": 1
+    },
+    "user:u_00343": {
+      "clicks": 1,
+      "impressions": 1,
+      "time_spent": 12,
+      "rows": 1
+    },
+    "user:u_00393": {
+      "clicks": 1,
+      "impressions": 20,
+      "time_spent": 27,
+      "rows": 1
+    },
+    "user:u_00550": {
+      "clicks": 3,
+      "impressions": 30,
+      "time_spent": 42,
+      "rows": 1
+    },
+    "user:u_00468": {
+      "clicks": 8,
+      "impressions": 36,
+      "time_spent": 45,
+      "rows": 1
+    },
+    "user:u_00746": {
+      "clicks": 2,
+      "impressions": 14,
+      "time_spent": 10,
+      "rows": 1
+    },
+    "user:u_00074": {
+      "clicks": 5,
+      "impressions": 32,
+      "time_spent": 33,
+      "rows": 1
+    },
+    "user:u_00217": {
+      "clicks": 2,
+      "impressions": 11,
+      "time_spent": 17,
+      "rows": 1
+    },
+    "user:u_00265": {
+      "clicks": 1,
+      "impressions": 14,
+      "time_spent": 55,
+      "rows": 1
+    },
+    "user:u_00657": {
+      "clicks": 1,
+      "impressions": 35,
+      "time_spent": 31,
+      "rows": 1
+    },
+    "user:u_00696": {
+      "clicks": 2,
+      "impressions": 3,
+      "time_spent": 36,
+      "rows": 1
+    },
+    "user:u_00357": {
+      "clicks": 0,
+      "impressions": 32,
+      "time_spent": 15,
+      "rows": 1
+    },
+    "user:u_00482": {
+      "clicks": 1,
+      "impressions": 15,
+      "time_spent": 27,
+      "rows": 1
+    },
+    "user:u_00200": {
+      "clicks": 8,
+      "impressions": 20,
+      "time_spent": 12,
+      "rows": 1
+    },
+    "user:u_00761": {
+      "clicks": 2,
+      "impressions": 8,
+      "time_spent": 37,
+      "rows": 1
+    },
+    "user:u_00663": {
+      "clicks": 3,
+      "impressions": 27,
+      "time_spent": 27,
+      "rows": 1
+    },
+    "user:u_00679": {
+      "clicks": 8,
+      "impressions": 22,
+      "time_spent": 40,
+      "rows": 1
+    },
+    "user:u_00124": {
+      "clicks": 0,
+      "impressions": 38,
+      "time_spent": 16,
+      "rows": 1
+    },
+    "user:u_00614": {
+      "clicks": 1,
+      "impressions": 7,
+      "time_spent": 71,
+      "rows": 1
+    },
+    "user:u_00188": {
+      "clicks": 0,
+      "impressions": 27,
+      "time_spent": 34,
+      "rows": 1
+    }
+  },
+  "engine": "mapreduce-local-sim"
+}

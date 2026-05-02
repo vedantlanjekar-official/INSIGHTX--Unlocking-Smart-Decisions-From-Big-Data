@@ -1,0 +1,3214 @@
+{
+  "profiles": [
+    {
+      "user_id": "u_00002",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "6",
+        "total_time_spent": "23",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00003",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "36",
+        "total_time_spent": "57",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00004",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "32",
+        "total_time_spent": "22",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00005",
+      "m": {
+        "segment": "0",
+        "total_clicks": "4",
+        "total_impressions": "52",
+        "total_time_spent": "49",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00011",
+      "m": {
+        "segment": "0",
+        "total_clicks": "2",
+        "total_impressions": "49",
+        "total_time_spent": "45",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00014",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "21",
+        "total_time_spent": "34",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00019",
+      "m": {
+        "segment": "0",
+        "total_clicks": "11",
+        "total_impressions": "28",
+        "total_time_spent": "66",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00022",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "5",
+        "total_time_spent": "35",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00023",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "39",
+        "total_time_spent": "40",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00024",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "18",
+        "total_time_spent": "10",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00027",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "19",
+        "total_time_spent": "19",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00031",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "23",
+        "total_time_spent": "36",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00032",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "34",
+        "total_time_spent": "27",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00033",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "36",
+        "total_time_spent": "23",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00034",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "7",
+        "total_time_spent": "28",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00035",
+      "m": {
+        "segment": "2",
+        "total_clicks": "1",
+        "total_impressions": "25",
+        "total_time_spent": "90",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00036",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "4",
+        "total_time_spent": "9",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00041",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "8",
+        "total_time_spent": "46",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00043",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "24",
+        "total_time_spent": "52",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00045",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "31",
+        "total_time_spent": "15",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00047",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "22",
+        "total_time_spent": "34",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00049",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "33",
+        "total_time_spent": "45",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00053",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "19",
+        "total_time_spent": "28",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00054",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "12",
+        "total_time_spent": "8",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00057",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "27",
+        "total_time_spent": "37",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00059",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "11",
+        "total_time_spent": "28",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00060",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "14",
+        "total_time_spent": "10",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00068",
+      "m": {
+        "segment": "0",
+        "total_clicks": "16",
+        "total_impressions": "36",
+        "total_time_spent": "61",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00074",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "32",
+        "total_time_spent": "33",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00079",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "3",
+        "total_time_spent": "44",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00088",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "22",
+        "total_time_spent": "39",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00093",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "37",
+        "total_time_spent": "18",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00098",
+      "m": {
+        "segment": "2",
+        "total_clicks": "2",
+        "total_impressions": "16",
+        "total_time_spent": "87",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00101",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "14",
+        "total_time_spent": "17",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00105",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "13",
+        "total_time_spent": "17",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00106",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "36",
+        "total_time_spent": "31",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00109",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "28",
+        "total_time_spent": "34",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00112",
+      "m": {
+        "segment": "2",
+        "total_clicks": "0",
+        "total_impressions": "55",
+        "total_time_spent": "147",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00116",
+      "m": {
+        "segment": "0",
+        "total_clicks": "6",
+        "total_impressions": "44",
+        "total_time_spent": "47",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00118",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "23",
+        "total_time_spent": "6",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00122",
+      "m": {
+        "segment": "2",
+        "total_clicks": "5",
+        "total_impressions": "27",
+        "total_time_spent": "63",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00124",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "38",
+        "total_time_spent": "16",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00131",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "38",
+        "total_time_spent": "17",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00134",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "34",
+        "total_time_spent": "37",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00140",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "24",
+        "total_time_spent": "39",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00142",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "8",
+        "total_time_spent": "71",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00143",
+      "m": {
+        "segment": "0",
+        "total_clicks": "4",
+        "total_impressions": "62",
+        "total_time_spent": "60",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00147",
+      "m": {
+        "segment": "3",
+        "total_clicks": "10",
+        "total_impressions": "14",
+        "total_time_spent": "35",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00148",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "17",
+        "total_time_spent": "27",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00151",
+      "m": {
+        "segment": "0",
+        "total_clicks": "4",
+        "total_impressions": "59",
+        "total_time_spent": "56",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00155",
+      "m": {
+        "segment": "1",
+        "total_clicks": "4",
+        "total_impressions": "35",
+        "total_time_spent": "31",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00156",
+      "m": {
+        "segment": "2",
+        "total_clicks": "5",
+        "total_impressions": "30",
+        "total_time_spent": "73",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00157",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "26",
+        "total_time_spent": "35",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00164",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "16",
+        "total_time_spent": "12",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00166",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "20",
+        "total_time_spent": "6",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00168",
+      "m": {
+        "segment": "0",
+        "total_clicks": "10",
+        "total_impressions": "34",
+        "total_time_spent": "47",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00169",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "7",
+        "total_time_spent": "72",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00170",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "8",
+        "total_time_spent": "16",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00172",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "15",
+        "total_time_spent": "28",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00180",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "6",
+        "total_time_spent": "66",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00181",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "29",
+        "total_time_spent": "21",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00182",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "18",
+        "total_time_spent": "24",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00183",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "22",
+        "total_time_spent": "37",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00185",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "16",
+        "total_time_spent": "13",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00186",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "20",
+        "total_time_spent": "32",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00187",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "37",
+        "total_time_spent": "28",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00188",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "27",
+        "total_time_spent": "34",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00191",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "24",
+        "total_time_spent": "42",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00193",
+      "m": {
+        "segment": "2",
+        "total_clicks": "1",
+        "total_impressions": "1",
+        "total_time_spent": "158",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00194",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "29",
+        "total_time_spent": "30",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00196",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "38",
+        "total_time_spent": "44",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00197",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "39",
+        "total_time_spent": "36",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00200",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "20",
+        "total_time_spent": "12",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00201",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "6",
+        "total_time_spent": "27",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00204",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "6",
+        "total_time_spent": "32",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00209",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "5",
+        "total_time_spent": "11",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00216",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "6",
+        "total_time_spent": "11",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00217",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "11",
+        "total_time_spent": "17",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00218",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "16",
+        "total_time_spent": "36",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00219",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "9",
+        "total_time_spent": "7",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00220",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "15",
+        "total_time_spent": "24",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00222",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "25",
+        "total_time_spent": "33",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00227",
+      "m": {
+        "segment": "2",
+        "total_clicks": "8",
+        "total_impressions": "17",
+        "total_time_spent": "81",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00229",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "38",
+        "total_time_spent": "41",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00230",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "26",
+        "total_time_spent": "63",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00232",
+      "m": {
+        "segment": "0",
+        "total_clicks": "9",
+        "total_impressions": "43",
+        "total_time_spent": "28",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00234",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "34",
+        "total_time_spent": "15",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00236",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "25",
+        "total_time_spent": "34",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00239",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "34",
+        "total_time_spent": "37",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00240",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "30",
+        "total_time_spent": "52",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00242",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "13",
+        "total_time_spent": "30",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00245",
+      "m": {
+        "segment": "0",
+        "total_clicks": "2",
+        "total_impressions": "68",
+        "total_time_spent": "43",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00246",
+      "m": {
+        "segment": "0",
+        "total_clicks": "7",
+        "total_impressions": "49",
+        "total_time_spent": "22",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00248",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "38",
+        "total_time_spent": "35",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00249",
+      "m": {
+        "segment": "1",
+        "total_clicks": "4",
+        "total_impressions": "16",
+        "total_time_spent": "48",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00250",
+      "m": {
+        "segment": "0",
+        "total_clicks": "15",
+        "total_impressions": "87",
+        "total_time_spent": "38",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00253",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "27",
+        "total_time_spent": "33",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00255",
+      "m": {
+        "segment": "0",
+        "total_clicks": "17",
+        "total_impressions": "111",
+        "total_time_spent": "104",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00256",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "40",
+        "total_time_spent": "29",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00258",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "28",
+        "total_time_spent": "30",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00259",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "32",
+        "total_time_spent": "43",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00260",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "13",
+        "total_time_spent": "25",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00261",
+      "m": {
+        "segment": "3",
+        "total_clicks": "11",
+        "total_impressions": "11",
+        "total_time_spent": "53",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00262",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "14",
+        "total_time_spent": "21",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00265",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "14",
+        "total_time_spent": "55",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00267",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "13",
+        "total_time_spent": "5",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00268",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "39",
+        "total_time_spent": "7",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00271",
+      "m": {
+        "segment": "3",
+        "total_clicks": "13",
+        "total_impressions": "18",
+        "total_time_spent": "56",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00275",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "20",
+        "total_time_spent": "41",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00277",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "9",
+        "total_time_spent": "27",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00281",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "4",
+        "total_time_spent": "10",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00284",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "7",
+        "total_time_spent": "24",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00286",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "12",
+        "total_time_spent": "22",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00287",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "13",
+        "total_time_spent": "10",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00289",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "16",
+        "total_time_spent": "32",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00290",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "24",
+        "total_time_spent": "29",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00291",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "39",
+        "total_time_spent": "43",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00295",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "1",
+        "total_time_spent": "25",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00297",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "11",
+        "total_time_spent": "20",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00298",
+      "m": {
+        "segment": "0",
+        "total_clicks": "5",
+        "total_impressions": "48",
+        "total_time_spent": "31",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00299",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "39",
+        "total_time_spent": "56",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00301",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "7",
+        "total_time_spent": "42",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00303",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "40",
+        "total_time_spent": "24",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00305",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "13",
+        "total_time_spent": "23",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00308",
+      "m": {
+        "segment": "2",
+        "total_clicks": "3",
+        "total_impressions": "31",
+        "total_time_spent": "98",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00309",
+      "m": {
+        "segment": "0",
+        "total_clicks": "8",
+        "total_impressions": "54",
+        "total_time_spent": "26",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00321",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "7",
+        "total_time_spent": "41",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00324",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "16",
+        "total_time_spent": "22",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00326",
+      "m": {
+        "segment": "2",
+        "total_clicks": "7",
+        "total_impressions": "18",
+        "total_time_spent": "79",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00327",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "23",
+        "total_time_spent": "32",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00331",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "31",
+        "total_time_spent": "13",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00332",
+      "m": {
+        "segment": "2",
+        "total_clicks": "11",
+        "total_impressions": "83",
+        "total_time_spent": "143",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00334",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "30",
+        "total_time_spent": "27",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00335",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "29",
+        "total_time_spent": "46",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00337",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "36",
+        "total_time_spent": "20",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00338",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "34",
+        "total_time_spent": "32",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00340",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "22",
+        "total_time_spent": "36",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00343",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "1",
+        "total_time_spent": "12",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00344",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "40",
+        "total_time_spent": "11",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00347",
+      "m": {
+        "segment": "2",
+        "total_clicks": "5",
+        "total_impressions": "33",
+        "total_time_spent": "76",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00351",
+      "m": {
+        "segment": "0",
+        "total_clicks": "9",
+        "total_impressions": "41",
+        "total_time_spent": "45",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00356",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "32",
+        "total_time_spent": "12",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00357",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "32",
+        "total_time_spent": "15",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00360",
+      "m": {
+        "segment": "3",
+        "total_clicks": "11",
+        "total_impressions": "29",
+        "total_time_spent": "30",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00362",
+      "m": {
+        "segment": "0",
+        "total_clicks": "9",
+        "total_impressions": "39",
+        "total_time_spent": "58",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00363",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "5",
+        "total_time_spent": "20",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00364",
+      "m": {
+        "segment": "2",
+        "total_clicks": "6",
+        "total_impressions": "34",
+        "total_time_spent": "68",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00366",
+      "m": {
+        "segment": "0",
+        "total_clicks": "8",
+        "total_impressions": "55",
+        "total_time_spent": "78",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00369",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "29",
+        "total_time_spent": "28",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00370",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "3",
+        "total_time_spent": "13",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00371",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "28",
+        "total_time_spent": "15",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00374",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "11",
+        "total_time_spent": "19",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00375",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "12",
+        "total_time_spent": "8",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00377",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "29",
+        "total_time_spent": "23",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00381",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "24",
+        "total_time_spent": "27",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00382",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "25",
+        "total_time_spent": "19",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00385",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "15",
+        "total_time_spent": "32",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00392",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "19",
+        "total_time_spent": "50",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00393",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "20",
+        "total_time_spent": "27",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00395",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "37",
+        "total_time_spent": "28",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00397",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "10",
+        "total_time_spent": "23",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00398",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "23",
+        "total_time_spent": "32",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00401",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "32",
+        "total_time_spent": "11",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00406",
+      "m": {
+        "segment": "2",
+        "total_clicks": "3",
+        "total_impressions": "20",
+        "total_time_spent": "71",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00408",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "17",
+        "total_time_spent": "56",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00409",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "32",
+        "total_time_spent": "14",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00415",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "1",
+        "total_time_spent": "22",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00416",
+      "m": {
+        "segment": "0",
+        "total_clicks": "8",
+        "total_impressions": "35",
+        "total_time_spent": "48",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00422",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "20",
+        "total_time_spent": "7",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00424",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "39",
+        "total_time_spent": "37",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00425",
+      "m": {
+        "segment": "2",
+        "total_clicks": "7",
+        "total_impressions": "49",
+        "total_time_spent": "128",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00427",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "16",
+        "total_time_spent": "29",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00428",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "29",
+        "total_time_spent": "27",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00431",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "16",
+        "total_time_spent": "19",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00432",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "2",
+        "total_time_spent": "20",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00433",
+      "m": {
+        "segment": "0",
+        "total_clicks": "6",
+        "total_impressions": "44",
+        "total_time_spent": "40",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00434",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "2",
+        "total_time_spent": "30",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00435",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "37",
+        "total_time_spent": "14",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00436",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "20",
+        "total_time_spent": "53",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00441",
+      "m": {
+        "segment": "3",
+        "total_clicks": "11",
+        "total_impressions": "21",
+        "total_time_spent": "58",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00446",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "27",
+        "total_time_spent": "12",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00447",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "7",
+        "total_time_spent": "14",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00457",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "29",
+        "total_time_spent": "41",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00461",
+      "m": {
+        "segment": "2",
+        "total_clicks": "3",
+        "total_impressions": "3",
+        "total_time_spent": "201",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00464",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "17",
+        "total_time_spent": "29",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00468",
+      "m": {
+        "segment": "0",
+        "total_clicks": "8",
+        "total_impressions": "36",
+        "total_time_spent": "45",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00472",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "35",
+        "total_time_spent": "47",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00477",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "27",
+        "total_time_spent": "14",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00478",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "36",
+        "total_time_spent": "19",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00480",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "32",
+        "total_time_spent": "11",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00482",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "15",
+        "total_time_spent": "27",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00485",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "19",
+        "total_time_spent": "26",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00495",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "33",
+        "total_time_spent": "30",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00499",
+      "m": {
+        "segment": "2",
+        "total_clicks": "3",
+        "total_impressions": "55",
+        "total_time_spent": "79",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00501",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "3",
+        "total_time_spent": "20",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00504",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "26",
+        "total_time_spent": "19",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00506",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "7",
+        "total_time_spent": "19",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00507",
+      "m": {
+        "segment": "0",
+        "total_clicks": "4",
+        "total_impressions": "74",
+        "total_time_spent": "57",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00508",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "20",
+        "total_time_spent": "34",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00509",
+      "m": {
+        "segment": "0",
+        "total_clicks": "4",
+        "total_impressions": "50",
+        "total_time_spent": "39",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00510",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "37",
+        "total_time_spent": "12",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00511",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "23",
+        "total_time_spent": "48",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00513",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "32",
+        "total_time_spent": "26",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00516",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "8",
+        "total_time_spent": "25",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00518",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "13",
+        "total_time_spent": "35",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00522",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "27",
+        "total_time_spent": "32",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00523",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "8",
+        "total_time_spent": "30",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00526",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "35",
+        "total_time_spent": "14",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00530",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "28",
+        "total_time_spent": "20",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00536",
+      "m": {
+        "segment": "0",
+        "total_clicks": "12",
+        "total_impressions": "65",
+        "total_time_spent": "80",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00537",
+      "m": {
+        "segment": "0",
+        "total_clicks": "5",
+        "total_impressions": "37",
+        "total_time_spent": "55",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00539",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "14",
+        "total_time_spent": "17",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00540",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "28",
+        "total_time_spent": "22",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00541",
+      "m": {
+        "segment": "0",
+        "total_clicks": "3",
+        "total_impressions": "44",
+        "total_time_spent": "40",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00543",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "29",
+        "total_time_spent": "21",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00545",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "32",
+        "total_time_spent": "15",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00547",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "8",
+        "total_time_spent": "34",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00550",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "30",
+        "total_time_spent": "42",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00555",
+      "m": {
+        "segment": "2",
+        "total_clicks": "3",
+        "total_impressions": "27",
+        "total_time_spent": "70",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00557",
+      "m": {
+        "segment": "2",
+        "total_clicks": "1",
+        "total_impressions": "23",
+        "total_time_spent": "82",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00561",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "6",
+        "total_time_spent": "11",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00562",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "30",
+        "total_time_spent": "43",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00564",
+      "m": {
+        "segment": "0",
+        "total_clicks": "6",
+        "total_impressions": "53",
+        "total_time_spent": "33",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00565",
+      "m": {
+        "segment": "3",
+        "total_clicks": "6",
+        "total_impressions": "16",
+        "total_time_spent": "64",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00566",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "11",
+        "total_time_spent": "24",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00571",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "30",
+        "total_time_spent": "22",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00575",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "34",
+        "total_time_spent": "7",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00576",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "5",
+        "total_time_spent": "31",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00577",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "6",
+        "total_time_spent": "13",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00580",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "9",
+        "total_time_spent": "36",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00581",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "7",
+        "total_time_spent": "14",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00583",
+      "m": {
+        "segment": "0",
+        "total_clicks": "5",
+        "total_impressions": "71",
+        "total_time_spent": "66",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00584",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "2",
+        "total_time_spent": "38",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00585",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "24",
+        "total_time_spent": "23",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00586",
+      "m": {
+        "segment": "2",
+        "total_clicks": "2",
+        "total_impressions": "54",
+        "total_time_spent": "85",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00589",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "14",
+        "total_time_spent": "38",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00590",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "15",
+        "total_time_spent": "7",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00591",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "23",
+        "total_time_spent": "18",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00592",
+      "m": {
+        "segment": "0",
+        "total_clicks": "8",
+        "total_impressions": "60",
+        "total_time_spent": "42",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00593",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "5",
+        "total_time_spent": "24",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00596",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "13",
+        "total_time_spent": "18",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00598",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "5",
+        "total_time_spent": "9",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00605",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "10",
+        "total_time_spent": "21",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00607",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "33",
+        "total_time_spent": "15",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00609",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "30",
+        "total_time_spent": "12",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00611",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "13",
+        "total_time_spent": "21",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00614",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "7",
+        "total_time_spent": "71",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00617",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "19",
+        "total_time_spent": "36",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00621",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "10",
+        "total_time_spent": "25",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00623",
+      "m": {
+        "segment": "3",
+        "total_clicks": "13",
+        "total_impressions": "31",
+        "total_time_spent": "27",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00624",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "8",
+        "total_time_spent": "24",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00628",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "17",
+        "total_time_spent": "54",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00631",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "5",
+        "total_time_spent": "15",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00634",
+      "m": {
+        "segment": "0",
+        "total_clicks": "13",
+        "total_impressions": "45",
+        "total_time_spent": "76",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00639",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "5",
+        "total_time_spent": "13",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00641",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "17",
+        "total_time_spent": "22",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00644",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "26",
+        "total_time_spent": "24",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00646",
+      "m": {
+        "segment": "0",
+        "total_clicks": "14",
+        "total_impressions": "74",
+        "total_time_spent": "51",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00648",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "7",
+        "total_time_spent": "25",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00651",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "39",
+        "total_time_spent": "26",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00652",
+      "m": {
+        "segment": "2",
+        "total_clicks": "12",
+        "total_impressions": "70",
+        "total_time_spent": "132",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00653",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "40",
+        "total_time_spent": "20",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00657",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "35",
+        "total_time_spent": "31",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00659",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "15",
+        "total_time_spent": "27",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00661",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "26",
+        "total_time_spent": "35",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00662",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "14",
+        "total_time_spent": "17",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00663",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "27",
+        "total_time_spent": "27",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00669",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "6",
+        "total_time_spent": "36",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00671",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "31",
+        "total_time_spent": "23",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00676",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "5",
+        "total_time_spent": "32",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00679",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "22",
+        "total_time_spent": "40",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00682",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "39",
+        "total_time_spent": "13",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00683",
+      "m": {
+        "segment": "0",
+        "total_clicks": "4",
+        "total_impressions": "57",
+        "total_time_spent": "67",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00685",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "13",
+        "total_time_spent": "54",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00686",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "13",
+        "total_time_spent": "27",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00689",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "37",
+        "total_time_spent": "62",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00691",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "6",
+        "total_time_spent": "11",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00692",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "23",
+        "total_time_spent": "13",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00693",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "15",
+        "total_time_spent": "12",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00695",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "35",
+        "total_time_spent": "20",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00696",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "3",
+        "total_time_spent": "36",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00697",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "21",
+        "total_time_spent": "15",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00705",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "9",
+        "total_time_spent": "5",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00706",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "17",
+        "total_time_spent": "18",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00713",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "38",
+        "total_time_spent": "59",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00714",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "7",
+        "total_time_spent": "30",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00716",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "33",
+        "total_time_spent": "24",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00725",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "37",
+        "total_time_spent": "11",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00727",
+      "m": {
+        "segment": "2",
+        "total_clicks": "5",
+        "total_impressions": "31",
+        "total_time_spent": "63",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00730",
+      "m": {
+        "segment": "2",
+        "total_clicks": "3",
+        "total_impressions": "45",
+        "total_time_spent": "79",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00731",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "10",
+        "total_time_spent": "22",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00733",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "18",
+        "total_time_spent": "15",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00736",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "20",
+        "total_time_spent": "60",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00737",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "40",
+        "total_time_spent": "19",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00740",
+      "m": {
+        "segment": "2",
+        "total_clicks": "3",
+        "total_impressions": "38",
+        "total_time_spent": "76",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00741",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "23",
+        "total_time_spent": "19",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00743",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "20",
+        "total_time_spent": "40",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00744",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "34",
+        "total_time_spent": "33",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00745",
+      "m": {
+        "segment": "1",
+        "total_clicks": "3",
+        "total_impressions": "22",
+        "total_time_spent": "14",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00746",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "14",
+        "total_time_spent": "10",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00750",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "40",
+        "total_time_spent": "50",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00754",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "29",
+        "total_time_spent": "32",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00755",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "5",
+        "total_time_spent": "39",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00756",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "8",
+        "total_time_spent": "29",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00758",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "30",
+        "total_time_spent": "60",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00759",
+      "m": {
+        "segment": "2",
+        "total_clicks": "3",
+        "total_impressions": "31",
+        "total_time_spent": "82",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00760",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "14",
+        "total_time_spent": "30",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00761",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "8",
+        "total_time_spent": "37",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00764",
+      "m": {
+        "segment": "0",
+        "total_clicks": "8",
+        "total_impressions": "55",
+        "total_time_spent": "42",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00768",
+      "m": {
+        "segment": "1",
+        "total_clicks": "0",
+        "total_impressions": "32",
+        "total_time_spent": "18",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00769",
+      "m": {
+        "segment": "2",
+        "total_clicks": "6",
+        "total_impressions": "32",
+        "total_time_spent": "78",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00773",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "24",
+        "total_time_spent": "22",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00775",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "8",
+        "total_time_spent": "28",
+        "top_campaign": "cmp_brand_awareness"
+      }
+    },
+    {
+      "user_id": "u_00783",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "19",
+        "total_time_spent": "32",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00788",
+      "m": {
+        "segment": "0",
+        "total_clicks": "6",
+        "total_impressions": "37",
+        "total_time_spent": "50",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00792",
+      "m": {
+        "segment": "2",
+        "total_clicks": "3",
+        "total_impressions": "43",
+        "total_time_spent": "127",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00793",
+      "m": {
+        "segment": "3",
+        "total_clicks": "5",
+        "total_impressions": "10",
+        "total_time_spent": "31",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00794",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "1",
+        "total_time_spent": "11",
+        "top_campaign": "cmp_retention"
+      }
+    },
+    {
+      "user_id": "u_00796",
+      "m": {
+        "segment": "1",
+        "total_clicks": "2",
+        "total_impressions": "26",
+        "total_time_spent": "16",
+        "top_campaign": "cmp_cross_sell"
+      }
+    },
+    {
+      "user_id": "u_00798",
+      "m": {
+        "segment": "1",
+        "total_clicks": "1",
+        "total_impressions": "7",
+        "total_time_spent": "16",
+        "top_campaign": "cmp_spring_sale"
+      }
+    },
+    {
+      "user_id": "u_00799",
+      "m": {
+        "segment": "3",
+        "total_clicks": "8",
+        "total_impressions": "36",
+        "total_time_spent": "20",
+        "top_campaign": "cmp_cross_sell"
+      }
+    }
+  ]
+}

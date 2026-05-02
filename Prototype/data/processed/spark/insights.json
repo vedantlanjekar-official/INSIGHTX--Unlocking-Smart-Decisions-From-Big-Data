@@ -1,0 +1,98 @@
+{
+  "by_device": [
+    {
+      "device": "desktop",
+      "total_clicks": 414,
+      "total_impressions": 2704,
+      "avg_time_spent": 27.06382978723404,
+      "events": 141
+    },
+    {
+      "device": "mobile",
+      "total_clicks": 393,
+      "total_impressions": 2757,
+      "avg_time_spent": 29.661971830985916,
+      "events": 142
+    },
+    {
+      "device": "tablet",
+      "total_clicks": 326,
+      "total_impressions": 2615,
+      "avg_time_spent": 29.60683760683761,
+      "events": 117
+    }
+  ],
+  "by_location": [
+    {
+      "location": "BR-SP",
+      "total_clicks": 110,
+      "total_impressions": 865,
+      "avg_time_spent": 30.0
+    },
+    {
+      "location": "DE-BER",
+      "total_clicks": 120,
+      "total_impressions": 938,
+      "avg_time_spent": 24.543478260869566
+    },
+    {
+      "location": "IN-MUM",
+      "total_clicks": 140,
+      "total_impressions": 861,
+      "avg_time_spent": 30.272727272727273
+    },
+    {
+      "location": "JP-TKY",
+      "total_clicks": 163,
+      "total_impressions": 1075,
+      "avg_time_spent": 27.673076923076923
+    },
+    {
+      "location": "UK-LON",
+      "total_clicks": 185,
+      "total_impressions": 1106,
+      "avg_time_spent": 27.93220338983051
+    },
+    {
+      "location": "US-CA",
+      "total_clicks": 176,
+      "total_impressions": 1127,
+      "avg_time_spent": 33.84905660377358
+    },
+    {
+      "location": "US-NY",
+      "total_clicks": 102,
+      "total_impressions": 1038,
+      "avg_time_spent": 28.34
+    },
+    {
+      "location": "US-TX",
+      "total_clicks": 137,
+      "total_impressions": 1066,
+      "avg_time_spent": 27.327272727272728
+    }
+  ],
+  "top_campaigns": [
+    {
+      "campaign_id": "cmp_spring_sale",
+      "clicks": 336,
+      "impressions": 2233
+    },
+    {
+      "campaign_id": "cmp_cross_sell",
+      "clicks": 283,
+      "impressions": 1976
+    },
+    {
+      "campaign_id": "cmp_brand_awareness",
+      "clicks": 268,
+      "impressions": 2258
+    },
+    {
+      "campaign_id": "cmp_retention",
+      "clicks": 246,
+      "impressions": 1609
+    }
+  ],
+  "engine": "standalone-python-simulating-spark"
+}

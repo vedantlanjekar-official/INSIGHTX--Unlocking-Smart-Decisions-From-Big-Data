@@ -1,0 +1,16 @@
+# HBase — low-latency wide-column store for user profiles & materialized features
+# Production: store latest aggregates + ML segment per user_id row key
+
+create 'marketing:user_profiles', {NAME=>'m', VERSIONS=>1, COMPRESSION=>'SNAPPY'}
+# column family 'm': metrics
+# Qualifiers examples:
+#   m:segment        (from MLlib)
+#   m:total_clicks
+#   m:total_impressions
+#   m:last_campaign
+
+# Example puts (shell):
+# put 'marketing:user_profiles', 'u_00001', 'm:segment', '2'
+# put 'marketing:user_profiles', 'u_00001', 'm:total_clicks', '120'
+
+# Lab: backend mirrors this schema into data/hbase/user_profiles.json for REST reads.

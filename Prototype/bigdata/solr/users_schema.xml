@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified Solr managed-schema fragment for academic packaging -->
+<schema name="marketing-users" version="1.6">
+  <field name="id" type="string" indexed="true" stored="true" required="true"/>
+  <field name="user_id" type="string" indexed="true" stored="true"/>
+  <field name="segment" type="pint" indexed="true" stored="true"/>
+  <field name="total_clicks" type="pint" indexed="true" stored="true"/>
+  <field name="total_impressions" type="pint" indexed="true" stored="true"/>
+  <field name="total_time_spent" type="pint" indexed="true" stored="true"/>
+  <field name="top_campaign" type="string" indexed="true" stored="true"/>
+  <uniqueKey>id</uniqueKey>
+  <fieldType name="string" class="solr.StrField" sortMissingLast="true"/>
+  <fieldType name="pint" class="solr.IntPointField" docValues="true"/>
+</schema>
